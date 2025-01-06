@@ -20,3 +20,4 @@ build/
 # Cache and lock files
 *.lock
 .cache/
+.vercel
